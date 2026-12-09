@@ -13,4 +13,4 @@ resources:
 
 images:
 - name: alpine
-  newTag: "3.24"
+  newTag: "3.25"
